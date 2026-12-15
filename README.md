@@ -2,7 +2,7 @@
 
 [![Release](https://img.shields.io/github/v/release/Beig-Rules/fa-rtl-tools)](https://github.com/Beig-Rules/fa-rtl-tools/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/Beig-Rules/fa-rtl-tools?style=social)](https://github.com/Beig-Rules/fa-rtl-tools/stargazers)
+[![Stars](https://img.shields.io/github/stars/Beig-Rules/fa-rtl-tools?style=social)](https://github.com/Beig-Rules/fa-rtl-tools)
 
 **Zero-dependency Persian / RTL utilities for JavaScript *and* Python** — digits, Jalali calendar, number-to-words, bidi safety, slugify, Persian sorting — **plus an AI-agent pack** (Claude skill, AGENTS.md snippet, Cursor rules) that teaches your coding agent the Persian rules it keeps getting wrong.
 
@@ -138,3 +138,13 @@ pip install git+https://github.com/Beig-Rules/fa-rtl-tools
 ## License
 
 MIT © 2026 Beig-Rules
+
+---
+
+© 2026 [Beig-Rules](https://github.com/Beig-Rules) — follow for more Persian/RTL and local-first tools ⭐
+
+<div dir="rtl" lang="fa">
+
+© ۲۰۲۶ [Beig-Rules](https://github.com/Beig-Rules) — برای ابزارهای بیشتر فارسی/راست‌به‌چپ و لوکال‌فرست، دنبالم کن ⭐
+
+</div>
