@@ -142,6 +142,8 @@ pip install git+https://github.com/Beig-Rules/fa-rtl-tools
 
 </div>
 
+**Related:** [awesome-rattle](https://beig-rules.github.io/awesome-rattle/) — A-to-Z guide to Anthropic's Rattle programming language (contracts & AnTT proofs) in English with Persian summaries; its Persian-digit example builds on this library's digit rules. آموزش زبان برنامه‌نویسی Rattle (رتل) به فارسی و انگلیسی.
+
 ## License
 
 MIT © 2026 Beig-Rules
