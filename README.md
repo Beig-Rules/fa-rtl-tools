@@ -24,15 +24,18 @@ pip install git+https://github.com/Beig-Rules/fa-rtl-tools
 
 ```js
 import {
-  toFaDigits, toEnDigits, normalizeFa,
-  gregorianToJalali, formatJalali,
+  toFaDigits, toEnDigits, toArDigits, normalizeFa,
+  gregorianToJalali, jalaliToGregorian, isLeapJalaliYear, formatJalali,
   numberToWordsFa, slugifyFa, bidiSafe, formatToman, compareFa,
 } from "fa-rtl-tools";
 
 toFaDigits("سال 2026");                 // "سال ۲۰۲۶"
 toEnDigits("پچژگکی ۱۲۳ ٤٥٦");           // "پچژگکی 123 456"  ← letters survive!
 normalizeFa("يك كتاب");                  // "یک کتاب"
+toArDigits("سال 2026");                  // "سال ٢٠٢٦"  (Arabic-Indic digits)
 gregorianToJalali(2026, 12, 15);         // { jy: 1405, jm: 9, jd: 24 }
+jalaliToGregorian(1405, 9, 24);          // { gy: 2026, gm: 12, gd: 15 }
+isLeapJalaliYear(1403);                  // true
 formatJalali(1405, 9, 24);               // "۲۴ آذر ۱۴۰۵"
 numberToWordsFa(1234);                   // "یک هزار و دویست و سی و چهار"
 slugifyFa("سلام دنیا");                  // "slam-dnya"
@@ -46,15 +49,18 @@ bidiSafe("قیمت iPhone 15 در تهران");     // Latin runs wrapped in LRM
 
 ```python
 from fa_rtl_tools import (
-    to_fa_digits, to_en_digits, normalize_fa,
-    gregorian_to_jalali, format_jalali,
+    to_fa_digits, to_en_digits, to_ar_digits, normalize_fa,
+    gregorian_to_jalali, jalali_to_gregorian, is_leap_jalali_year, format_jalali,
     number_to_words_fa, slugify_fa, bidi_safe, format_toman, fa_sort_key,
 )
 
 to_fa_digits("سال 2026")                 # "سال ۲۰۲۶"
 to_en_digits("پچژگکی ۱۲۳ ٤٥٦")           # "پچژگکی 123 456"
 normalize_fa("يك كتاب")                  # "یک کتاب"
+to_ar_digits("سال 2026")                 # "سال ٢٠٢٦"  (Arabic-Indic digits)
 gregorian_to_jalali(2026, 12, 15)        # (1405, 9, 24)
+jalali_to_gregorian(1405, 9, 24)         # (2026, 12, 15)
+is_leap_jalali_year(1403)                # True
 format_jalali(1405, 9, 24)               # "۲۴ آذر ۱۴۰۵"
 number_to_words_fa(1234)                 # "یک هزار و دویست و سی و چهار"
 slugify_fa("سلام دنیا")                  # "slam-dnya"
@@ -93,6 +99,7 @@ Covers: digit ranges, letter normalization, ZWNJ, Jalali conversion, bidi/LRM, P
 | `bidiSafe(s)` | `bidi_safe(s)` | Wrap Latin/number runs in LRM (U+200E) |
 | `formatToman(n, opts)` | `format_toman(n, ...)` | `۱٬۲۵۰٬۰۰۰ تومان` |
 | `compareFa(a,b)` | `compare_fa(a,b)` / `fa_sort_key(s)` | Persian alphabetical order |
+| `JALALI_MONTHS` | `JALALI_MONTHS` | Jalali month names, فروردین … اسفند |
 
 ## Tests
 
